@@ -2,11 +2,11 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
-import Db  from "../../Assets/Projects/Db.png";
+import Db  from "../../Assets/Projects/db.jpg";
 import hotelbooking from "../../Assets/Projects/hotelbooking.jpg";
-import JWT from "../../Assets/Projects/JWT.jpg";
-import Redis from "../../Assets/Projects/Redis.webp";
-import vegan from "../../Assets/Projects/vegan.png";
+import JWT from "../../Assets/Projects/JWT.jpeg";
+import Redis from "../../Assets/Projects/Redis.jpeg";
+import vegan from "../../Assets/Projects/vegan.jpg";
 
 function Projects() {
   return (
